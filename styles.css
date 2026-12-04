@@ -448,10 +448,6 @@
             }
         }
     }
-
-    .text-info-version {
-        color: var(--color-text-info-button-version);
-    }
 }
 
 @layer components {
