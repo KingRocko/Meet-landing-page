@@ -87,11 +87,11 @@
 
         --color-white: white;
         --color-cyan-300: hsl(192 90% 77%);
-        --color-cyan-400: hsl(192, 54%, 64%);
+        --color-cyan-400: hsl(192 54% 64%);
         --color-cyan-600: hsl(192 37% 48%);
-        --color-cyan-600-alpha: hsl(192 37% 48% / 90%);
+        --color-cyan-600-alpha-90: hsl(192 37% 48% / 90%);
         --color-purple-300: hsl(268 100% 86%);
-        --color-purple-400: hsl(268, 55%, 71%);
+        --color-purple-400: hsl(268 55% 71%);
         --color-purple-600: hsl(268 34% 53%);
         --color-slate-300: hsl(240 18% 85%);
         --color-slate-600: hsl(240 10% 57%);
@@ -102,6 +102,7 @@
         --font-weight-black: 900;
 
         --font-size-150: 0.75rem;
+        --font-size-175: 0.875rem;
         --font-size-200: 1rem;
         --font-size-225: 1.125rem;
         --font-size-400: 2rem;
@@ -138,7 +139,7 @@
         --color-bg-button-download-hover: var(--color-cyan-400);
         --color-bg-button-info: var(--color-purple-600);
         --color-bg-button-info-hover: var(--color-purple-400);
-        --color-bg-footer-mixin: var(--color-cyan-600-alpha);
+        --color-bg-footer-overlay: var(--color-cyan-600-alpha-90);
         --color-bg-divider: var(--color-white);
 
         --color-text-heading: var(--color-slate-900);
@@ -172,7 +173,7 @@
         --letter-spacing-tagline: var(--letter-spacing-widest);
 
         --border-radius-button: var(--border-radius-full);
-        --border-radius-images: var(--border-radius-100);
+        --border-radius-image: var(--border-radius-100);
 
         @media (width >= 48em) {
             --font-size-heading-secondary: var(--font-size-450);
@@ -184,16 +185,17 @@
             --font-size-base: var(--font-size-225);
             --font-size-tagline: var(--font-size-200);
         }
-
-        body {
-            background-color: var(--color-bg-body);
-            font-family: var(--font-family-base), sans-serif;
-            color: var(--color-text-base);
-            font-size: var(--font-size-base);
-            font-weight: var(--font-weight-base);
-            line-height: var(--line-height-base);
-        }
     }
+
+    body {
+        background-color: var(--color-bg-body);
+        font-family: var(--font-family-base), sans-serif;
+        color: var(--color-text-base);
+        font-size: var(--font-size-base);
+        font-weight: var(--font-weight-base);
+        line-height: var(--line-height-base);
+    }
+
 }
 
 @layer layout {
@@ -285,6 +287,10 @@
         max-inline-size: 325px;
         margin: 0 auto;
 
+        .text-base {
+            max-inline-size: 450px;
+        }
+
         @media (width >= 48em) {
             max-inline-size: 430px;
         }
@@ -334,7 +340,7 @@
         max-inline-size: 350px;
 
         img {
-            border-radius: var(--border-radius-images);
+            border-radius: var(--border-radius-image);
         }
 
         @media (width >= 50em) {
@@ -395,8 +401,8 @@
         align-items: center;
         block-size: 374px;
         background-image: linear-gradient(
-                var(--color-bg-footer-mixin),
-                var(--color-bg-footer-mixin)
+                var(--color-bg-footer-overlay),
+                var(--color-bg-footer-overlay)
         ),
         url("assets/desktop/image-footer.jpg");
         background-repeat: no-repeat;
