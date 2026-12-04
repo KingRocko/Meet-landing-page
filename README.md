@@ -17,6 +17,8 @@ This is a solution to the [Meet landing page challenge on Frontend Mentor](https
 
 ## Overview
 
+I built a mobile-first landing page for Meet using Flexbox and CSS Grid to adapt the layout to different screen sizes. The download and “What is it?” buttons change colour on hover, and clamp() lets font sizes and padding adjust smoothly as the viewport changes. In the footer, a translucent linear-gradient() tints the background image while keeping it visible.
+
 ### The challenge
 
 Users should be able to:
