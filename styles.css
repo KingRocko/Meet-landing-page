@@ -274,12 +274,16 @@
         position: relative;
         right: -10px;
         justify-self: end;
+
+        @media (width >= 78em) {
+            padding-block-start: clamp(0px, (100vw - 78rem) * 90 / 522, 50px);
+        }
     }
 
     .section-1-content-wrapper {
         display: flex;
         flex-direction: column;
-        justify-content: center;
+        justify-content: start;
         align-items: center;
         grid-area: content;
         gap: var(--space-300);
